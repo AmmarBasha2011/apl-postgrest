@@ -1,20 +1,20 @@
 {
-  "name": "postgrest",
-  "package": "postgrest",
-  "version": "1.0.0",
-  "title": "مكتبة postgrest — مكتبة postgrest للغة APL للغة APL",
-  "description": "مكتبة postgrest للغة APL. كلمات عربية للغة APL تلف حزمة postgrest.",
-  "entry": "postgrest_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "postgrest"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "postgrest"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-postgrest"
+ "name": "postgrest",
+ "package": "postgrest",
+ "version": "1.0.0",
+ "title": "مكتبة postgrest للغة APL",
+ "description": "مكتبة postgrest للغة APL. كلمات عربية للغة APL تلف حزمة postgrest.",
+ "entry": "postgrest_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "postgrest"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "postgrest"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-postgrest"
 }
